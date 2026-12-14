@@ -1,0 +1,49 @@
+name: numora_flutter
+description: "NUMORA - Place Value Adventure. Complete Flutter migration of the NUMORA learning app."
+publish_to: 'none'
+version: 1.0.22+23
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+  http: ^1.5.0
+  crypto: ^3.0.6
+  audioplayers: ^6.5.0
+  flutter_tts: ^4.2.3
+  share_plus: ^11.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Baloo2
+      fonts:
+        - asset: assets/fonts/Baloo2-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Baloo2-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Baloo2-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Baloo2-ExtraBold.ttf
+          weight: 800
+  assets:
+    - assets/images/
+    - assets/sfx/
+    - assets/music/
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: assets/images/icon.png
+  adaptive_icon_background: "#E6F4FE"
+  adaptive_icon_foreground: assets/images/android-icon-foreground.png
