@@ -15,6 +15,47 @@ Migrated from React Native (see [docs/MIGRATION.md](docs/MIGRATION.md) and [docs
   <img src="assets/images/icon.png" alt="NUMORA app icon" width="160" />
 </p>
 
+## App Screenshots / UI Showcase
+
+Every screen below was captured from the Flutter UI at phone size (430 × 932) with a 2× pixel ratio. Regenerate them at any time with:
+
+```bash
+flutter test test/widget/screenshot_capture_test.dart
+```
+
+### Onboarding & accounts
+
+| | | |
+|---|---|---|
+| <img src="docs/screenshots/01_splash.png" width="240" /><br/>Splash | <img src="docs/screenshots/02_welcome.png" width="240" /><br/>Welcome | <img src="docs/screenshots/03_register.png" width="240" /><br/>Register |
+| <img src="docs/screenshots/04_register_confirm_modal.png" width="240" /><br/>Register · confirm dialog | <img src="docs/screenshots/05_login.png" width="240" /><br/>Log in | <img src="docs/screenshots/06_teacher_login.png" width="240" /><br/>Teacher / Admin login |
+
+### Learner home & menus
+
+| | | |
+|---|---|---|
+| <img src="docs/screenshots/10_sessions.png" width="240" /><br/>The 8 Sessions | <img src="docs/screenshots/11_sessions_scrolled.png" width="240" /><br/>Sessions · scrolled | <img src="docs/screenshots/12_profile.png" width="240" /><br/>Profile |
+| <img src="docs/screenshots/13_progress.png" width="240" /><br/>Progress | <img src="docs/screenshots/14_settings.png" width="240" /><br/>Settings | <img src="docs/screenshots/15_achievements.png" width="240" /><br/>Achievements |
+| <img src="docs/screenshots/16_rewards.png" width="240" /><br/>Rewards |  |  |
+
+### Learning activities
+
+| | | |
+|---|---|---|
+| <img src="docs/screenshots/20_activity_intro.png" width="240" /><br/>Activity intro | <img src="docs/screenshots/21_difficulty.png" width="240" /><br/>Difficulty picker | <img src="docs/screenshots/22_place_value_discover.png" width="240" /><br/>Place Value · Discover |
+| <img src="docs/screenshots/23_place_value_explore.png" width="240" /><br/>Place Value · Explore | <img src="docs/screenshots/24_place_value_practice.png" width="240" /><br/>Place Value · Practice | <img src="docs/screenshots/25_place_value_play.png" width="240" /><br/>Place Value · Play |
+| <img src="docs/screenshots/26_build_learn.png" width="240" /><br/>Build the Number · Learn | <img src="docs/screenshots/27_build_explore.png" width="240" /><br/>Build the Number · Explore | <img src="docs/screenshots/28_build_simulate.png" width="240" /><br/>Build the Number · Simulate |
+| <img src="docs/screenshots/29_build_play.png" width="240" /><br/>Build the Number · Play | <img src="docs/screenshots/30_whats_my_number.png" width="240" /><br/>What's My Number? | <img src="docs/screenshots/31_place_value_challenge.png" width="240" /><br/>Place Value Challenge |
+| <img src="docs/screenshots/32_addition_game.png" width="240" /><br/>Add Numbers | <img src="docs/screenshots/33_falling_numbers.png" width="240" /><br/>Falling Numbers | <img src="docs/screenshots/34_regrouping_stages.png" width="240" /><br/>Regrouping Fun · Stages |
+| <img src="docs/screenshots/35_regrouping_fun.png" width="240" /><br/>Regrouping Fun | <img src="docs/screenshots/36_number_race.png" width="240" /><br/>Number Race |  |
+
+### Teacher area & dialogs
+
+| | | |
+|---|---|---|
+| <img src="docs/screenshots/40_teacher_dashboard.png" width="240" /><br/>Teacher dashboard | <img src="docs/screenshots/41_teacher_student.png" width="240" /><br/>Teacher · student view | <img src="docs/screenshots/42_teacher_signout_modal.png" width="240" /><br/>Sign-out dialog |
+| <img src="docs/screenshots/43_game_over_modal.png" width="240" /><br/>Game-over dialog |  |  |
+
 ## The eight learning sessions
 
 | # | Session | What the child does |
@@ -97,7 +138,7 @@ assets/
   music/                    Background music loops
   sfx/                      Sound effects
 test/                       Unit and widget tests
-docs/                       Migration checklist and RN → Flutter feature comparison
+docs/                       Migration notes, RN → Flutter comparison and UI screenshots (docs/screenshots/)
 web/                        Web runner
 android/                    Android runner
 ```
